@@ -1,0 +1,6 @@
+{
+  "appId": "com.penpath.vapt",
+  "appName": "PenPath",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0b0f14" }
+}

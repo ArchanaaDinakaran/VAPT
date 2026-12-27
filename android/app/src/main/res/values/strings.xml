@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PenPath</string>
+    <string name="title_activity_main">PenPath</string>
+    <string name="package_name">com.penpath.vapt</string>
+    <string name="custom_url_scheme">com.penpath.vapt</string>
+</resources>

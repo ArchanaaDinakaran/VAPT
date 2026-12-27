@@ -1,0 +1,25 @@
+{
+  "name": "penpath",
+  "productName": "PenPath",
+  "version": "1.0.0",
+  "description": "PenPath: offline VAPT learning app (24CYS335) with 1000+ questions, flashcards, games and CVSS lab",
+  "main": "electron/main.js",
+  "author": "Archanaa & team",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "build:content": "python3 content/build.py",
+    "pack:win": "electron-packager . PenPath --platform=win32 --arch=x64 --icon=assets/icon.ico --out=dist --overwrite --ignore=^/android --ignore=^/dist --ignore=^/content --ignore=^/test",
+    "android:sync": "npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0",
+    "@electron/packager": "^18.3.6",
+    "electron": "^33.0.0"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  }
+}
